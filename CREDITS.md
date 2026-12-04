@@ -1,12 +1,7 @@
-# Paintings
+# Images
 
-All are public-domain paintings. Files supplied by hand (Krøyer, Homer, Hammershøi, Whistler) should have their exact source page recorded here.
-
-| File | Painting | Artist | Collection | Source |
-|---|---|---|---|---|
-| img/hero-wide.jpg, img/hero-tall.jpg | Still Life, c. 1665 (cropped) | Abraham van Beyeren | Rijksmuseum (SK-A-3944) | https://commons.wikimedia.org/wiki/File:Stilleven_Rijksmuseum_SK-A-3944.jpeg |
-| img/kroyer-party.jpg | Hip, Hip, Hurrah! Artists’ Party at Skagen, 1888 | P.S. Krøyer | Gothenburg Museum of Art (F 62) | supplied by Fuller |
-| img/coorte-peaches.jpg | Peaches and apricots on a stone ledge | Adriaen Coorte | see source page | https://commons.wikimedia.org/wiki/File:Adriaen_Coorte_-_Perziken_en_abrikozen_op_een_stenen_richel.jpg |
-| img/renoir-dance.jpg | Dance at Bougival, 1883 | Pierre-Auguste Renoir | Museum of Fine Arts, Boston | supplied by Fuller (DressedUp.jpg) |
-| img/homer-boat.jpg | The Blue Boat, 1892 | Winslow Homer | Museum of Fine Arts, Boston | supplied by Fuller |
-| img/holsoe-interior.jpg | Interior (title to confirm) | Carl Holsøe | to confirm | supplied by Fuller (CarlHolsoe.png) |
+| File | Image | Source |
+|---|---|---|
+| img/hero-wide.jpg | Abraham van Beyeren, Still Life, c. 1665 (cropped), Rijksmuseum SK-A-3944, public domain | https://commons.wikimedia.org/wiki/File:Stilleven_Rijksmuseum_SK-A-3944.jpeg |
+| img/renoir-dance.jpg | Pierre-Auguste Renoir, Dance at Bougival, 1883, Museum of Fine Arts, Boston, public domain | supplied by Fuller |
+| img/hero-boathouse.jpg, img/hero-boathouse-tall.jpg, img/stouts-dinner.jpg, img/stouts-crossing.jpg, img/stouts-room.jpg, img/stouts-great-room.jpg, img/stouts-lodge-night.jpg | Painted Stout's Island scenes made for this site with Nano Banana Pro, from photos supplied by Steph (SERCE), several by Mary Shelton Photo | generated Dec 4, 2026 |
