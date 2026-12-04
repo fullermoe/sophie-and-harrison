@@ -12,4 +12,4 @@ All images are painted Stout's Island scenes made for this site with Nano Banana
 | img/stouts-sitting-room.jpg | The sitting room with the white fireplace |
 | img/stouts-great-room.jpg | The Great Room |
 | img/stouts-lodge-night.jpg | The main lodge at sunset |
-| img/happy-days-stone.png | Ink drawing of the Island of Happy Days stone |
+
