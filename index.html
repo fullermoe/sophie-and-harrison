@@ -23,7 +23,7 @@
 @font-face{font-family:"Cormorant Garamond";font-weight:400;font-style:italic;src:url("fonts/cormorant-400i.woff2") format("woff2");font-display:swap}
 @font-face{font-family:"Cormorant Garamond";font-weight:600;src:url("fonts/cormorant-600.woff2") format("woff2");font-display:swap}
 
-:root,.theme-cream{
+:root,.theme-cream{ --pine:#7E8458;
   /* Version A: cream (default) */
   color-scheme:light;
   --ivory:#F5F0E6;        /* the paper */
@@ -63,7 +63,7 @@
 }
 
 /* Version B: green, lifted */
-.theme-green{
+.theme-green{ --pine:#B3B784;
   color-scheme:dark;
   --bg:#2F4A3C;
   --bg-2:#294236;
@@ -78,7 +78,7 @@
   --glass-fg:#F5F0E6;
 }
 /* sections that sit on paper: every colour inside follows */
-.paper,.theme-green .alt{background:var(--paper-bg);--fg:var(--paper-fg);--text:var(--paper-fg);--muted:rgba(31,58,46,.74);--rule:rgba(31,58,46,.2);--wash-blend:multiply;color:var(--text)}
+.paper,.theme-green .alt{background:var(--paper-bg);--pine:#7E8458;--fg:var(--paper-fg);--text:var(--paper-fg);--muted:rgba(31,58,46,.74);--rule:rgba(31,58,46,.2);--wash-blend:multiply;color:var(--text)}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--ground);font-size:clamp(16px,.62vw + 6.6px,23px)}
